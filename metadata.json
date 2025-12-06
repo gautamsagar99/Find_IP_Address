@@ -1,0 +1,5 @@
+{
+  "name": "IP & Binary Resolver",
+  "description": "A developer tool to resolve domain names to IPv4/IPv6 addresses and convert IPv4 to Decimal Integer and continuous Binary formats, featuring AI-powered explanations.",
+  "requestFramePermissions": []
+}
